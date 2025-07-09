@@ -16,9 +16,12 @@
 
 ## List
 
-### Generative models for 3D Scene Reconstruction
-
 - LRM: Large Reconstruction Model for Single Image to 3D. [[Paper](https://arxiv.org/abs/2311.04400)] ![Static Badge](https://img.shields.io/badge/ICLR-%202024-blue)
+
+- Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation. [[Paper](https://arxiv.org/abs/2505.02836)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
+
+### Generative models for 3D Scene Reconstruction
 
 - Zero-1-to-G: Taming Pretrained 2D Diffusion Model for Direct 3D Generation.[[Paper](https://arxiv.org/abs/2501.05427)] ![Static Badge](https://img.shields.io/badge/arXiv-%202501-red)
 
