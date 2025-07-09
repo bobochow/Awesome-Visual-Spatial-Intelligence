@@ -89,6 +89,7 @@ This is an active repository, you can watch for following the latest advances.
     - [2D Vision-Driven 3D Perception and Downstream Tasks](./topic/2D_Downstream_Tasks.md)
       - [3D Detection](./topic/2D_Downstream_Tasks.md#3d-detection)
       - [Depth-based 3D Detection](./topic/2D_Downstream_Tasks.md#depth-based-3d-detection)
+      - [Depth-based 3D Segmentation](./topic/2D_Downstream_Tasks.md#depth-based-3d-segmentation)
       - [Semantic Occupancy Prediction](./topic/2D_Downstream_Tasks.md#semantic-occupancy-prediction)
       - [Semantic Occupancy Completion](./topic/2D_Downstream_Tasks.md#semantic-occupancy-completion)
       - [3D Segmentation](./topic/2D_Downstream_Tasks.md#3d-semantic-segmentation)
