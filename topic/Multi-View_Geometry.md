@@ -53,6 +53,8 @@
 
 - TAPIP3D: Tracking Any Point in Persistent 3D Geometry [[Paper](https://arxiv.org/abs/2504.14717)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- DiffusionSfM: Predicting Structure and Motion via Ray Origin and Endpoint Diffusion [[Paper](https://arxiv.org/abs/2505.05473)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
 
 ### Self-supervised 3D Representation Learning
 
