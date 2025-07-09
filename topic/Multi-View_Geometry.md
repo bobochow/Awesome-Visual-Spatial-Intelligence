@@ -60,5 +60,6 @@
 
 - LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias [[Paper](https://arxiv.org/abs/2410.17242)] ![Static Badge](https://img.shields.io/badge/ICLR-%202024-blue)
 
+- RayZer: A Self-supervised Large View Synthesis Model [[Paper](https://arxiv.org/abs/2505.00702)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
 - ......
