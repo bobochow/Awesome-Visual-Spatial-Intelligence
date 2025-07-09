@@ -111,6 +111,9 @@
 
 - R1-Reward: Training Multimodal Reward Model Through Stable Reinforcement Learning [[Paper](https://arxiv.org/abs/2505.02835)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
+- Unified Multimodal Chain-of-Thought Reward Model through Reinforcement Fine-Tuning [[Paper](https://arxiv.org/abs/2505.03318)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
+
 - ......
 
 ## Benchmark
