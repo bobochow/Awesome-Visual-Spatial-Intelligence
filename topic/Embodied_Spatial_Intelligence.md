@@ -132,7 +132,9 @@
 
 - ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning [[Paper](https://arxiv.org/abs/2503.21860)]![Static Badge](https://img.shields.io/badge/arXiv-%202503-red)
 
-
 - ......
+
+### Vision-Language-Action Models
+- Robotic Visual Instruction [[Paper](https://arxiv.org/abs/2505.00693)]![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
 
