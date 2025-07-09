@@ -14,6 +14,9 @@
 - MonoDINO-DETR: Depth-Enhanced Monocular 3D Object Detection Using a Vision Foundation Model [[Paper](https://arxiv.org/abs/2502.00315)] ![Static Badge](https://img.shields.io/badge/arXiv-%202502-red)
 - ......
 
+## Depth-based 3D Semantic Segmentation
+- OpenFusion: An Open-vocabulary Real-time Scene Understanding System [[Paper](https://arxiv.org/abs/2504.19266)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
+
 ## Semantic Occupancy Prediction
 - VoxFormer: Sparse Voxel Transformer for Camera-Based 3D Semantic Scene Completion [[Paper](https://arxiv.org/abs/2302.12251)] ![Static Badge](https://img.shields.io/badge/CVPR-%202023-blue)
 - Tri-Perspective View for Vision-Based 3D Semantic Occupancy Prediction [[Paper](https://ieeexplore.ieee.org/document/10203437)] ![Static Badge](https://img.shields.io/badge/CVPR-%202023-blue)
