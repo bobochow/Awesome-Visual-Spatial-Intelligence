@@ -123,6 +123,8 @@ This is an active repository, you can watch for following the latest advances.
 - [Hybrid 3D Representation](./topic/Hybrid_3D_Representation.md)
 
 - [Multi-View Geometry](./topic/Multi-View_Geometry.md)
+  - [Large-scale 3D Vision Models](./topic/Multi-View_Geometry.md#large-scale-3d-vision-models)
+  - [Self-supervised 3D Representation Learning](./topic/Multi-View_Geometry.md#self-supervised-3d-representation-learning)
 
 - [Point Cloud](./topic/Point_Cloud.md)
   - [3D Backbone](./topic/PC_Backbone.md)
