@@ -55,8 +55,10 @@
 
 
 ### Self-supervised 3D Representation Learning
+
+- CroCo: Self-Supervised Pre-training for 3D Vision Tasks by Cross-View Completion [[Paper](https://arxiv.org/abs/2210.10716)] ![Static Badge](https://img.shields.io/badge/NeurIPS-%202022-blue)
+
 - LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias [[Paper](https://arxiv.org/abs/2410.17242)] ![Static Badge](https://img.shields.io/badge/ICLR-%202024-blue)
 
-- 
 
 - ......
