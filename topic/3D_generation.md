@@ -47,4 +47,5 @@
 
 ### Generative models for 3D Scene Reconstruction
 
+- Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models. [[Paper](https://arxiv.org/abs/2503.01774)] ![Static Badge](https://img.shields.io/badge/CVPR-%202025-blue)
 
