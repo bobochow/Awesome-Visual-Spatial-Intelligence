@@ -109,6 +109,8 @@
 
 - Perception-R1: Pioneering Perception Policy with Reinforcement Learning [[Paper](https://arxiv.org/abs/2504.07954)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- R1-Reward: Training Multimodal Reward Model Through Stable Reinforcement Learning [[Paper](https://arxiv.org/abs/2505.02835)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
 - ......
 
 ## Benchmark
