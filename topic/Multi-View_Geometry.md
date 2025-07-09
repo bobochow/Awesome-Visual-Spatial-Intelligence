@@ -7,6 +7,8 @@
 
 ## List
 
+### Large-scale 3D Vision Models
+
 - PoseDiffusion: Solving Pose Estimation via Diffusion-aided Bundle Adjustment [[Paper](https://arxiv.org/abs/2311.17145)] ![Static Badge](https://img.shields.io/badge/ICCV-%202023-blue)
 
 - RelPose++: Recovering 6D Poses from Sparse-view Observations [[Paper](https://arxiv.org/abs/2305.04926)] ![Static Badge](https://img.shields.io/badge/3DV-%202024-blue)
@@ -51,5 +53,10 @@
 
 - TAPIP3D: Tracking Any Point in Persistent 3D Geometry [[Paper](https://arxiv.org/abs/2504.14717)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+
+### Self-supervised 3D Representation Learning
+- LVSM: A Large View Synthesis Model with Minimal 3D Inductive Bias [[Paper](https://arxiv.org/abs/2410.17242)] ![Static Badge](https://img.shields.io/badge/ICLR-%202024-blue)
+
+- 
 
 - ......
