@@ -147,4 +147,6 @@
 
 - VisuLogic: A Benchmark for Evaluating Visual Reasoning in Multi-modal Large Language Models [[Paper](https://arxiv.org/abs/2504.15279)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- Hypo3D: Exploring Hypothetical Reasoning in 3D [[Paper](https://arxiv.org/abs/2502.00954)] ![Static Badge](https://img.shields.io/badge/arXiv-%202502-red)
+
 - ......
