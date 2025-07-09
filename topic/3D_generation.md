@@ -13,6 +13,8 @@
 
 - Recent Advance in 3D Object and Scene Generation: A Survey [[Paper](https://arxiv.org/abs/2504.11734)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- 3D Scene Generation: A Survey [[Paper](https://arxiv.org/abs/2505.05474)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
 
 ## List
 
@@ -38,6 +40,8 @@
 - Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models. [[Paper](https://arxiv.org/abs/2503.01774)] ![Static Badge](https://img.shields.io/badge/CVPR-%202025-blue)
 
 - Vivid3D: Generating 3D Scenes from Single Images with Video Diffusion Models. [[Paper](https://arxiv.org/abs/2504.11092)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
+
+- HoloTime: Taming Video Diffusion Models for Panoramic 4D Scene Generation [[Paper](https://arxiv.org/abs/2504.21650)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
 - ......
 
