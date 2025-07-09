@@ -15,6 +15,9 @@
 
 
 ## List
+
+### Generative models for 3D Scene Reconstruction
+
 - LRM: Large Reconstruction Model for Single Image to 3D. [[Paper](https://arxiv.org/abs/2311.04400)] ![Static Badge](https://img.shields.io/badge/ICLR-%202024-blue)
 
 - Zero-1-to-G: Taming Pretrained 2D Diffusion Model for Direct 3D Generation.[[Paper](https://arxiv.org/abs/2501.05427)] ![Static Badge](https://img.shields.io/badge/arXiv-%202501-red)
@@ -28,6 +31,10 @@
 - OmniAudio: Generating Spatial Audio from 360-Degree Video. [[Paper](https://arxiv.org/abs/2504.14906)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
 - HiScene: Creating Hierarchical 3D Scenes with Isometric View Generation. [[Paper](https://arxiv.org/abs/2504.13072)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
+
+- Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models. [[Paper](https://arxiv.org/abs/2503.01774)] ![Static Badge](https://img.shields.io/badge/CVPR-%202025-blue)
+
+- Vivid3D: Generating 3D Scenes from Single Images with Video Diffusion Models. [[Paper](https://arxiv.org/abs/2504.11092)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
 - ......
 
@@ -45,7 +52,7 @@
 
 - ......
 
-### Generative models for 3D Scene Reconstruction
 
-- Difix3D+: Improving 3D Reconstructions with Single-Step Diffusion Models. [[Paper](https://arxiv.org/abs/2503.01774)] ![Static Badge](https://img.shields.io/badge/CVPR-%202025-blue)
+
+
 
