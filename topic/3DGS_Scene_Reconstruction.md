@@ -14,7 +14,7 @@
 
 - NeuralGS: Bridging Neural Fields and 3D Gaussian Splatting for Compact 3D Representations [[Paper](https://arxiv.org/abs/2503.23162)] ![Static Badge](https://img.shields.io/badge/arXiv-%202503-red)
 
-
+- SparSplat: Fast Multi-View Reconstruction with Generalizable 2D Gaussian Splatting [[Paper](https://arxiv.org/abs/2505.02175)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
 
 ## Geometric and Material
