@@ -139,5 +139,7 @@
 
 ### SLAM
 
+- WildGS-SLAM: Monocular Gaussian Splatting SLAM in Dynamic Environments [[Paper](https://arxiv.org/abs/2504.03886)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
+
 - Large-Scale Gaussian Splatting SLAM [[Paper](https://arxiv.org/abs/2505.09915)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
