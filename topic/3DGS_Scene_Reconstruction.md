@@ -63,6 +63,8 @@
 
 - Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction [[Paper](https://arxiv.org/abs/2504.07961)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- Hybrid 3D-4D Gaussian Splatting for Fast Dynamic Scene Representation [[Paper](https://arxiv.org/abs/2505.13215)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
 
 ## Large-Scale Scene Reconstruction
 
