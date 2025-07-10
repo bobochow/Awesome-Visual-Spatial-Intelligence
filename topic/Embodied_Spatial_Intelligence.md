@@ -137,4 +137,7 @@
 ### Vision-Language-Action Models
 - Robotic Visual Instruction [[Paper](https://arxiv.org/abs/2505.00693)]![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
+### SLAM
+
+- Large-Scale Gaussian Splatting SLAM [[Paper](https://arxiv.org/abs/2505.09915)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
