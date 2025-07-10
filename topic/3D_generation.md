@@ -47,6 +47,8 @@
 
 - CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image. [[Paper](https://arxiv.org/abs/2502.12894)] ![Static Badge](https://img.shields.io/badge/arXiv-%202502-red)
 
+- Constructing a 3D Town from a Single Image. [[Paper](https://arxiv.org/abs/2505.15765)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
 - ......
 
 ### Generative models for dense prediction
