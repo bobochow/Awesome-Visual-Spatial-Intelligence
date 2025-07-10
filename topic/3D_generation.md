@@ -43,6 +43,8 @@
 
 - HoloTime: Taming Video Diffusion Models for Panoramic 4D Scene Generation [[Paper](https://arxiv.org/abs/2504.21650)] ![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- CAST: Component-Aligned 3D Scene Reconstruction from an RGB Image. [[Paper](https://arxiv.org/abs/2502.12894)] ![Static Badge](https://img.shields.io/badge/arXiv-%202502-red)
+
 - ......
 
 ### Generative models for dense prediction
