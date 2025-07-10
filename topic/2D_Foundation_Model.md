@@ -42,6 +42,8 @@
 - DepthLab: From Partial to Complete [[Paper](https://arxiv.org/abs/2412.18153)] ![Static Badge](https://img.shields.io/badge/arXiv-%202412-red)
 - DepthMaster: Taming Diffusion Models for Monocular Depth Estimation [[Paper](https://arxiv.org/abs/2501.02576)] ![Static Badge](https://img.shields.io/badge/arXiv-%202501-red)
 
+- Depth Anything with Any Prior [[Paper](https://doi.org/10.48550/arXiv.2505.10565)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
+
 - ......
 
 ## Spatial-aware 2D Model
