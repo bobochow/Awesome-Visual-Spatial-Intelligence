@@ -55,6 +55,7 @@
 
 - DiffusionSfM: Predicting Structure and Motion via Ray Origin and Endpoint Diffusion [[Paper](https://arxiv.org/abs/2505.05473)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
+- Learning Multi-frame and Monocular Prior for Estimating Geometry in Dynamic Scenes [[Paper](https://arxiv.org/abs/2505.01737)] ![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
 ### Self-supervised 3D Representation Learning
 
