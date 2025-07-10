@@ -46,6 +46,7 @@
 
 - Training-Free Hierarchical Scene Understanding for Gaussian Splatting with Superpoint Graphs [[Paper](https://arxiv.org/abs/2504.13153)]![Static Badge](https://img.shields.io/badge/arXiv-%202504-red)
 
+- iSegMan: Interactive Segment-and-Manipulate 3D Gaussians [[Paper](https://arxiv.org/abs/2505.11934)]![Static Badge](https://img.shields.io/badge/arXiv-%202505-red)
 
 ## Semantic Occupancy Prediction
 
