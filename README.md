@@ -12,6 +12,8 @@ This is an active repository, you can watch for following the latest advances.
 - Embodied Intelligence
     - [Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide)  ![Stars](https://img.shields.io/github/stars/TianxingChen/Embodied-AI-Guide?style=social) ![Last Commit](https://img.shields.io/github/last-commit/TianxingChen/Embodied-AI-Guide)
 
+    - [Awesome Embodied AI (BotsTest)](https://github.com/fendouai/awesome-embodied-ai) ![Stars](https://img.shields.io/github/stars/fendouai/awesome-embodied-ai?style=social) ![Last Commit](https://img.shields.io/github/last-commit/fendouai/awesome-embodied-ai)
+
     - [awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) ![Stars](https://img.shields.io/github/stars/jonyzhang2023/awesome-embodied-vla-va-vln?style=social) ![Last Commit](https://img.shields.io/github/last-commit/jonyzhang2023/awesome-embodied-vla-va-vln)
 
     - [Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List) ![Stars](https://img.shields.io/github/stars/HCPLab-SYSU/Embodied_AI_Paper_List?style=social) ![Last Commit](https://img.shields.io/github/last-commit/HCPLab-SYSU/Embodied_AI_Paper_List)
