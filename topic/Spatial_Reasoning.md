@@ -91,6 +91,8 @@
 
 ## Reinforcement Learning Based Multimodal Chain-of-Thought Reasoning
 
+- Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model [[Paper](https://arxiv.org/abs/2610.32177)] ![Static Badge](https://img.shields.io/badge/arXiv-%202610-red)
+
 - MetaSpatial: Reinforcing 3D Spatial Reasoning in VLMs for the Metaverse [[Paper](https://arxiv.org/abs/2503.18470)] ![Static Badge](https://img.shields.io/badge/arXiv-%202503-red)
 
 - Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning [[Paper](https://arxiv.org/abs/2503.20752)] ![Static Badge](https://img.shields.io/badge/arXiv-%202503-red)
